@@ -6,9 +6,9 @@
     "test": "grunt test",
     "livereload": "sudo -p 'enter password for sudo:' grunt livereload",
     "serve": "sudo -p 'enter password for sudo:' grunt serve",
-    "start": "sudo -p 'enter password for sudo:' grunt start",
+    "start": "node init && sudo -p 'enter password for sudo:' grunt start",
     "eslint": "eslint --fix \"src/**/*.jsx\" src/",
-    "build": "grunt release_test_link --production"
+    "build": "node init && grunt release_test_link --production"
   },
   "repository": {
     "type": "git",
